@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docseeker"
+version = "1.0.0"
+description = "File-to-Markdown converter CLI with safety flags (Python standard library only, offline)"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "CyberBoy50" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+docseeker = "docseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docseeker*"]
